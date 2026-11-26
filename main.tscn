@@ -13,10 +13,10 @@ script = ExtResource("1_ig7tw")
 
 [node name="TargetButton" type="Button" parent="." unique_id=533716513]
 layout_mode = 0
-offset_left = 529.0
-offset_top = 239.0
-offset_right = 711.0
-offset_bottom = 390.0
+offset_left = 3.0
+offset_top = 123.0
+offset_right = 185.0
+offset_bottom = 274.0
 text = "Click Me!"
 
 [node name="ScoreLabel" type="Label" parent="." unique_id=749145708]
