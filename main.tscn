@@ -27,4 +27,18 @@ offset_right = 163.0
 offset_bottom = 93.0
 text = "Score: 0"
 
+[node name="TimeLabel" type="Label" parent="." unique_id=344010383]
+layout_mode = 0
+offset_left = 1057.0
+offset_top = 38.0
+offset_right = 1122.0
+offset_bottom = 66.0
+text = "Time: 30"
+
+[node name="GameTimer" type="Timer" parent="." unique_id=1134820941]
+wait_time = 30.0
+one_shot = true
+autostart = true
+
 [connection signal="pressed" from="TargetButton" to="." method="_on_target_button_pressed"]
+[connection signal="timeout" from="GameTimer" to="." method="_on_game_timer_timeout"]
